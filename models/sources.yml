@@ -1,0 +1,17 @@
+version: 2
+
+
+sources:
+  - name: btc
+    database: btc
+    schema: btc_schema
+    tables:
+      - name: btc
+        freshness:
+          warn_after:
+            count: 30
+            period: day
+          error_after:
+            count: 30
+            period: day
+        loaded_at_field: BLOCK_TIMESTAMP
